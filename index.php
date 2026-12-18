@@ -99,66 +99,73 @@ $sprints = [
         'code' => 'Sprint 08',
         'titre' => 'CRUD Catégories Admin',
         'dossier' => 'sprint-08',
-        'entree' => 'sprint-08/index.php',
+        'entree' => 'sprint-08/src/index.php',
         'entree_label' => 'Site public',
         'liens_secondaires' => [
-            ['url' => 'sprint-08/admin/index.php', 'label' => 'Espace Admin'],
-            ['url' => 'sprint-08/install.php', 'label' => 'Installer la BDD']
+            ['url' => 'sprint-08/src/admin/index.php', 'label' => 'Espace Admin'],
+            ['url' => 'sprint-08/src/install.php', 'label' => 'Installer la BDD'],
+            ['url' => 'sprint-08/sandbox-js/tri.js', 'label' => 'Sandbox JS'],
+            ['url' => 'sprint-08/README.md', 'label' => 'Livrables S8']
         ],
-        'stack' => 'PHP Admin / JS',
-        'resume' => 'Interface d\'administration (admin/css/admin-style.css), CRUD complet des catégories (liste.php, form.php, pattern PRG) et confirmation JS dans js/admin.js.'
+        'stack' => 'PHP Admin / JS / Tri JS',
+        'resume' => 'Interface admin dans src/admin/ (CRUD catégories PRG), js/admin.js, tri.js dans sandbox-js/ et docs/ (message-sos.md, slide.md).'
     ],
     [
         'code' => 'Sprint 09',
         'titre' => 'CRUD Articles Admin',
         'dossier' => 'sprint-09',
-        'entree' => 'sprint-09/index.php',
+        'entree' => 'sprint-09/src/index.php',
         'entree_label' => 'Site public',
         'liens_secondaires' => [
-            ['url' => 'sprint-09/admin/index.php', 'label' => 'Espace Admin'],
-            ['url' => 'sprint-09/install.php', 'label' => 'Installer la BDD']
+            ['url' => 'sprint-09/src/admin/index.php', 'label' => 'Espace Admin'],
+            ['url' => 'sprint-09/src/install.php', 'label' => 'Installer la BDD'],
+            ['url' => 'sprint-09/sandbox-js/solution.js', 'label' => 'Sandbox JS'],
+            ['url' => 'sprint-09/README.md', 'label' => 'Livrables S9']
         ],
-        'stack' => 'PHP / Upload Sécurisé',
-        'resume' => 'CRUD complet des articles (admin/articles/liste.php, form.php) avec jointures catégories/auteurs et upload d\'image sécurisé (2 Mo, MIME, extension).'
+        'stack' => 'PHP / Upload Sécurisé / JS',
+        'resume' => 'CRUD complet des articles dans src/admin/articles/ (jointures + upload sécurisé), solution.js dans sandbox-js/ et docs/ (daily-reporting, recette, veille).'
     ],
     [
         'code' => 'Sprint 10',
         'titre' => 'Authentification Admin',
         'dossier' => 'sprint-10',
-        'entree' => 'sprint-10/index.php',
+        'entree' => 'sprint-10/src/index.php',
         'entree_label' => 'Site public',
         'liens_secondaires' => [
-            ['url' => 'sprint-10/admin/index.php', 'label' => 'Connexion Admin'],
-            ['url' => 'sprint-10/install.php', 'label' => 'Installer la BDD']
+            ['url' => 'sprint-10/src/admin/index.php', 'label' => 'Connexion Admin'],
+            ['url' => 'sprint-10/src/install.php', 'label' => 'Installer la BDD'],
+            ['url' => 'sprint-10/README.md', 'label' => 'Livrables S10']
         ],
         'stack' => 'Sessions / Bcrypt / JS',
-        'resume' => 'Authentification complète (login.php, logout.php, check.php), sessions $_SESSION, password_verify() et validation client JS du login.'
+        'resume' => 'Authentification complète dans src/admin/auth/ (login, logout, check), sessions $_SESSION, password_verify(), validation JS et docs/ S10.'
     ],
     [
         'code' => 'Sprint 11',
         'titre' => 'Recherche & Filtres Admin',
         'dossier' => 'sprint-11',
-        'entree' => 'sprint-11/index.php',
+        'entree' => 'sprint-11/src/index.php',
         'entree_label' => 'Site public',
         'liens_secondaires' => [
-            ['url' => 'sprint-11/admin/index.php', 'label' => 'Espace Admin'],
-            ['url' => 'sprint-11/install.php', 'label' => 'Installer la BDD']
+            ['url' => 'sprint-11/src/admin/index.php', 'label' => 'Espace Admin'],
+            ['url' => 'sprint-11/src/install.php', 'label' => 'Installer la BDD'],
+            ['url' => 'sprint-11/README.md', 'label' => 'Livrables S11']
         ],
         'stack' => 'PDO LIKE / Filtres GET',
-        'resume' => 'Recherche par mot-clé (GET q) sur articles et catégories, filtrage par catégorie (GET categorie_id) en PDO préparé et interactions DOM dans js/admin.js.'
+        'resume' => 'Recherche GET q et filtre GET categorie_id en PDO préparé dans src/admin/, interactions DOM dans src/js/admin.js et docs/ (recette, veille).'
     ],
     [
         'code' => 'Sprint 12',
         'titre' => 'Finalisation & Soutenance',
         'dossier' => 'sprint-12',
-        'entree' => 'sprint-12/index.php',
+        'entree' => 'sprint-12/src/index.php',
         'entree_label' => 'Site public',
         'liens_secondaires' => [
-            ['url' => 'sprint-12/admin/index.php', 'label' => 'Espace Admin'],
-            ['url' => 'sprint-12/install.php', 'label' => 'Installer la BDD']
+            ['url' => 'sprint-12/src/admin/index.php', 'label' => 'Espace Admin'],
+            ['url' => 'sprint-12/src/install.php', 'label' => 'Installer la BDD'],
+            ['url' => 'sprint-12/README.md', 'label' => 'Livrables S12']
         ],
         'stack' => 'CSS3 Responsive / Final',
-        'resume' => 'Design responsive CSS3 pur (@media max-width 900px / 640px) pour Public et Admin, parité complète avec l\'application de référence et README.md.'
+        'resume' => 'Design responsive CSS3 pur (@media max-width 900px / 640px) dans src/, parité complète avec l\'application de référence et docs/ (recette finale, veille).'
     ],
 ];
 ?>
