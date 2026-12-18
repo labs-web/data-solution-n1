@@ -1,4 +1,4 @@
-﻿# Script de lancement du serveur local PHP (Niveau N1)
+# Script de lancement du serveur local PHP (Niveau N1)
 # Ce script lance le serveur interne de PHP dans src/ et force l'affichage de toutes les erreurs.
 
 Write-Host "=========================================" -ForegroundColor Cyan
