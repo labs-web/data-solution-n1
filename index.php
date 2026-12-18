@@ -58,11 +58,14 @@ $sprints = [
         'code' => 'Sprint 05',
         'titre' => 'Données Fichiers & Fonctions',
         'dossier' => 'sprint-05',
-        'entree' => 'sprint-05/index.php',
+        'entree' => 'sprint-05/src/index.php',
         'entree_label' => 'Ouvrir le site PHP',
-        'liens_secondaires' => [],
-        'stack' => 'PHP / JSON',
-        'resume' => 'Extraction des fonctions modulaires dans fonctions.php et chargement des articles et catégories depuis des fichiers JSON.'
+        'liens_secondaires' => [
+            ['url' => 'sprint-05/sandbox-js/fonctions.js', 'label' => 'Sandbox JS'],
+            ['url' => 'sprint-05/README.md', 'label' => 'Livrables S5']
+        ],
+        'stack' => 'PHP / JSON / Sandbox JS',
+        'resume' => 'Extraction des fonctions modulaires dans src/fonctions.php, données JSON dans src/data/, fonctions JS dans sandbox-js/ et MLD/Gestion/Veille dans docs/.'
     ],
     [
         'code' => 'Sprint 06',
