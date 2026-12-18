@@ -4,9 +4,9 @@ Ce dépôt héberge les `12` snapshots progressifs (`sprint-01/` à `sprint-12/`
 
 ## Progression par Session (`sprint-01` à `sprint-12`)
 
-- `sprint-01/` — **Premiers pas dans le Web :** livrables documentaires dans `docs/` (`methode/`, `analyse/`, `conception/`, `veille/`) et scripts JavaScript Node.js dans `sandbox-js/` (`package.json`, `presentation.js`, `article.js`, `echange.js`), sans code HTML/CSS (`9` fichiers ; ancien snapshot archivé dans `archives/sprint-01/`).
-- `sprint-02/` — **Page Article HTML/CSS :** code source autonome du Blog isolé dans `src/` (`public-article.html`, `css/style.css`, `images/`), exercices `sandbox-js/` (`conditions.js`, `boucles.js`, `pyramide.js`) et `6` documents `docs/` (`15` fichiers ; ancien snapshot archivé dans `archives/sprint-02/`).
-- `sprint-03/` — **Page d'Accueil Statique :** consolidation de `css/style.css` (`10` fichiers).
+- `sprint-01/` — **Premiers pas dans le Web :** livrables réels des tutoriels dans `docs/` (`analyse/`, `conception/`, `veille/{lien,requete-http,synthese,outils,slide}.md`) et `sandbox-js/` (`bonjour.js`, `presentation.js`, `article.js`, `echange.js`), sans code HTML/CSS (`13` fichiers).
+- `sprint-02/` — **Page Article HTML/CSS :** code source autonome du Blog isolé dans `src/` (`public-article.html`, `css/style.css`, `images/`), exercices `sandbox-js/` (`booleen.js`, `conditions.js`, `boucles.js`, `pyramide.js`, `debug.html`) et `6` documents `docs/` réels (`17` fichiers).
+- `sprint-03/` — **Page d'Accueil Statique :** code source dans `src/` (`public-index.html`, `public-article.html`, `css/{global,layout,components,pages}.css`, `images/`), `6` scripts `sandbox-js/` (`tableaux.js`, `tableaux-modifier.js`, `decompte.js`, `caisse.js`, `algorithmes.js`, `synthese-ventes.js`) et `4` documents `docs/` (`20` fichiers).
 - `sprint-04/` — **Page d'Accueil Dynamique PHP :** passage en PHP procédural (`index.php`, `index-template.php`, tableau en mémoire), ajout de `serve.ps1` et archivage dans `maquette/` (`18` fichiers).
 - `sprint-05/` — **Données Fichiers & Fonctions :** extraction de `fonctions.php` et lecture JSON dans `data/articles.json` et `data/categories.json` (`21` fichiers).
 - `sprint-06/` — **Connexion BDD MySQL :** création de `database.sql` (avec hash bcrypt valide pour `admin@blog.local` / `admin`), `db.php` (PDO) et `install.php` en remplacement des fichiers JSON et de `fonctions.php` (`21` fichiers).

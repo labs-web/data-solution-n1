@@ -31,13 +31,15 @@ $sprints = [
         'code' => 'Sprint 03',
         'titre' => 'Page d\'Accueil Statique',
         'dossier' => 'sprint-03',
-        'entree' => 'sprint-03/public-index.html',
+        'entree' => 'sprint-03/src/public-index.html',
         'entree_label' => 'Ouvrir l\'accueil HTML',
         'liens_secondaires' => [
-            ['url' => 'sprint-03/public-article.html', 'label' => 'Page article HTML']
+            ['url' => 'sprint-03/src/public-article.html', 'label' => 'Page article HTML'],
+            ['url' => 'sprint-03/sandbox-js/tableaux.js', 'label' => 'Sandbox JS'],
+            ['url' => 'sprint-03/README.md', 'label' => 'Livrables S3']
         ],
-        'stack' => 'HTML5 / CSS3',
-        'resume' => 'Consolidation des styles CSS3 de la page d\'accueil et de la page article (css/style.css).'
+        'stack' => 'HTML5 / CSS3 / Sandbox JS',
+        'resume' => 'Page d\'accueil et page article dans src/ (4 CSS modulaires global, layout, components, pages), 6 scripts tableaux dans sandbox-js/ et 4 livrables dans docs/.'
     ],
     [
         'code' => 'Sprint 04',
