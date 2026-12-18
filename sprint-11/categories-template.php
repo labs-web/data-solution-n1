@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
-    
+
     <!-- =====================================================
          MENU (EN-TÊTE)
     ====================================================== -->
@@ -22,7 +22,7 @@
             </a>
             <ul class="liens-navigation">
                 <li><a href="index.php">Accueil</a></li>
-                <li><a href="categories.php" style="color:var(--couleur-primaire); font-weight:bold;">Catégories</a></li>
+                <li><a href="categories.php" class="actif">Catégories</a></li>
                 <li><a href="apropos.php">À propos</a></li>
             </ul>
             <a href="admin/index.php" class="bouton-principal">
@@ -38,28 +38,28 @@
         <!-- Affichage d'une catégorie spécifique -->
         <header class="entete-page-simple">
             <span class="etiquette">Catégorie</span>
-            <h1><?= htmlspecialchars($categorieActuelle['libelle']) ?></h1>
-            <p>Retrouvez tous les articles de la catégorie <?= htmlspecialchars($categorieActuelle['libelle']) ?>.</p>
+            <h1><?= htmlspecialchars($categorieActuelle['libelle'], ENT_QUOTES, 'UTF-8') ?></h1>
+            <p>Retrouvez tous les articles de la catégorie <?= htmlspecialchars($categorieActuelle['libelle'], ENT_QUOTES, 'UTF-8') ?>.</p>
         </header>
 
         <main class="section-articles">
             <div class="conteneur-articles">
-                
+
                 <?php if (count($articles) > 0): ?>
                     <div class="grille-articles">
                         <?php foreach ($articles as $article): ?>
                             <div class="carte-article">
-                                <a href="article.php?id=<?= $article['id'] ?>" class="carte-image">
-                                    <img src="images/<?= htmlspecialchars($article['image'] ?: 'article-example.png') ?>" alt="Illustration">
+                                <a href="article.php?id=<?= (int)$article['id'] ?>" class="carte-image">
+                                    <img src="images/<?= htmlspecialchars($article['image'] ?: 'article-example.png', ENT_QUOTES, 'UTF-8') ?>" alt="Illustration">
                                 </a>
-                                <span class="etiquette-categorie <?= htmlspecialchars($article['categorie_couleur']) ?>">
-                                    <?= htmlspecialchars($article['categorie_libelle']) ?>
+                                <span class="etiquette-categorie <?= htmlspecialchars($article['categorie_couleur'], ENT_QUOTES, 'UTF-8') ?>">
+                                    <?= htmlspecialchars($article['categorie_libelle'], ENT_QUOTES, 'UTF-8') ?>
                                 </span>
                                 <div class="carte-contenu">
-                                    <h3><a href="article.php?id=<?= $article['id'] ?>"><?= htmlspecialchars($article['titre']) ?></a></h3>
-                                    <p><?= htmlspecialchars(mb_substr($article['contenu'], 0, 100)) ?>...</p>
+                                    <h3><a href="article.php?id=<?= (int)$article['id'] ?>"><?= htmlspecialchars($article['titre'], ENT_QUOTES, 'UTF-8') ?></a></h3>
+                                    <p><?= htmlspecialchars(mb_substr($article['contenu'], 0, 100), ENT_QUOTES, 'UTF-8') ?>...</p>
                                     <div class="carte-meta">
-                                        <span><?= date('d M Y', strtotime($article['date_creation'])) ?></span>
+                                        <span><?= htmlspecialchars(date('d M Y', strtotime($article['date_creation'])), ENT_QUOTES, 'UTF-8') ?></span>
                                         <span>5 min</span>
                                     </div>
                                 </div>
@@ -67,12 +67,12 @@
                         <?php endforeach; ?>
                     </div>
                 <?php else: ?>
-                    <p style="text-align:center; padding: 40px;">Aucun article dans cette catégorie pour le moment.</p>
+                    <p class="message-vide">Aucun article dans cette catégorie pour le moment.</p>
                 <?php endif; ?>
 
             </div>
         </main>
-        
+
     <?php else: ?>
         <!-- Affichage de la liste de toutes les catégories -->
         <header class="entete-page-simple">
@@ -80,11 +80,11 @@
             <h1>Explorez nos thématiques</h1>
         </header>
 
-        <main class="section-articles" style="text-align: center; padding: 40px;">
-            <div class="liste-filtres" style="justify-content: center;">
+        <main class="section-articles section-categories-liste">
+            <div class="liste-filtres liste-filtres-centres">
                 <?php foreach ($toutesLesCategories as $cat): ?>
-                    <a href="categories.php?id=<?= $cat['id'] ?>" class="pilule-filtre" style="font-size: 1.2rem; padding: 15px 30px;">
-                        <?= htmlspecialchars($cat['libelle']) ?>
+                    <a href="categories.php?id=<?= (int)$cat['id'] ?>" class="pilule-filtre pilule-grande">
+                        <?= htmlspecialchars($cat['libelle'], ENT_QUOTES, 'UTF-8') ?>
                     </a>
                 <?php endforeach; ?>
             </div>
@@ -118,5 +118,6 @@
         </div>
     </footer>
 
+    <script defer src="js/script.js"></script>
 </body>
 </html>

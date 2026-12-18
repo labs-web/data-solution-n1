@@ -262,3 +262,41 @@
     border-radius: 50%;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
+
+/* UTILITAIRES DE PAGES PUBLIQUES */
+.meta-article-detail {
+    margin-top: 20px;
+    color: var(--couleur-secondaire);
+    font-size: 14px;
+}
+
+.message-vide {
+    text-align: center;
+    padding: 40px 16px;
+    color: var(--couleur-secondaire);
+}
+
+.section-categories-liste {
+    text-align: center;
+    padding: 40px 24px;
+}
+
+.liste-filtres-centres {
+    justify-content: center;
+}
+
+.titre-centre {
+    text-align: center;
+}
+
+.separateur-article {
+    margin: 40px 0;
+    border: none;
+    border-top: 1px solid var(--couleur-bordure);
+}
+
+.note-contact {
+    text-align: center;
+    color: var(--couleur-secondaire);
+    font-style: italic;
+}

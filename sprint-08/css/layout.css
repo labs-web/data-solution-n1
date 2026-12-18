@@ -45,8 +45,13 @@
     font-size: 14px;
 }
 
-.liens-navigation a:hover {
+.liens-navigation a:hover,
+.liens-navigation a.actif {
     color: var(--couleur-primaire);
+}
+
+.liens-navigation a.actif {
+    font-weight: 700;
 }
 
 

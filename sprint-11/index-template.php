@@ -62,8 +62,8 @@
                 <div class="liste-filtres">
                     <a href="index.php" class="pilule-filtre actif">Tous les articles</a>
                     <?php foreach ($categories as $cat): ?>
-                        <a href="categorie.php?id=<?= $cat['id'] ?>" class="pilule-filtre">
-                            <?= htmlspecialchars($cat['libelle']) ?>
+                        <a href="categories.php?id=<?= (int)$cat['id'] ?>" class="pilule-filtre">
+                            <?= htmlspecialchars($cat['libelle'], ENT_QUOTES, 'UTF-8') ?>
                         </a>
                     <?php endforeach; ?>
                 </div>
@@ -82,20 +82,20 @@
             <div class="grille-articles">
                 <?php foreach ($articles as $article): ?>
                     <div class="carte-article">
-                        <a href="article.php?id=<?= $article['id'] ?>" class="carte-image">
-                            <img src="images/<?= htmlspecialchars($article['image'] ?: 'article-example.png') ?>" alt="Illustration de l'article">
+                        <a href="article.php?id=<?= (int)$article['id'] ?>" class="carte-image">
+                            <img src="images/<?= htmlspecialchars($article['image'] ?: 'article-example.png', ENT_QUOTES, 'UTF-8') ?>" alt="Illustration de l'article">
                         </a>
-                        <span class="etiquette-categorie <?= htmlspecialchars($article['categorie_couleur']) ?>">
-                            <?= htmlspecialchars($article['categorie_libelle']) ?>
+                        <span class="etiquette-categorie <?= htmlspecialchars($article['categorie_couleur'], ENT_QUOTES, 'UTF-8') ?>">
+                            <?= htmlspecialchars($article['categorie_libelle'], ENT_QUOTES, 'UTF-8') ?>
                         </span>
                         <div class="carte-contenu">
-                            <h3><a href="article.php?id=<?= $article['id'] ?>"><?= htmlspecialchars($article['titre']) ?></a></h3>
+                            <h3><a href="article.php?id=<?= (int)$article['id'] ?>"><?= htmlspecialchars($article['titre'], ENT_QUOTES, 'UTF-8') ?></a></h3>
                             <p>
                                 <!-- Affichage d'un résumé court -->
-                                <?= htmlspecialchars(mb_substr($article['contenu'], 0, 100)) ?>...
+                                <?= htmlspecialchars(mb_substr($article['contenu'], 0, 100), ENT_QUOTES, 'UTF-8') ?>...
                             </p>
                             <div class="carte-meta">
-                                <span><?= date('d M Y', strtotime($article['date_creation'])) ?></span>
+                                <span><?= htmlspecialchars(date('d M Y', strtotime($article['date_creation'])), ENT_QUOTES, 'UTF-8') ?></span>
                                 <span>5 min</span>
                             </div>
                         </div>
@@ -131,5 +131,7 @@
             <p>&copy; 2026 Mon Blog Personnel.</p>
         </div>
     </footer>
+
+    <script defer src="js/script.js"></script>
 </body>
 </html>

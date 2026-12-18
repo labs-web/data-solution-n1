@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
-    
+
     <!-- =====================================================
          MENU (EN-TÊTE)
     ====================================================== -->
@@ -23,7 +23,7 @@
             <ul class="liens-navigation">
                 <li><a href="index.php">Accueil</a></li>
                 <li><a href="categories.php">Catégories</a></li>
-                <li><a href="apropos.php" style="color:var(--couleur-primaire); font-weight:bold;">À propos</a></li>
+                <li><a href="apropos.php" class="actif">À propos</a></li>
             </ul>
             <a href="admin/index.php" class="bouton-principal">
                 Espace Admin
@@ -44,13 +44,13 @@
     ====================================================== -->
     <main class="conteneur-principal-article">
         <article class="corps-article">
-            
+
             <!-- Photo de profil -->
             <img src="images/author.jpg" alt="Photo de l'auteur" class="photo-profil">
 
-            <h2 style="text-align: center;">Qui suis-je ?</h2>
+            <h2 class="titre-centre">Qui suis-je ?</h2>
             <p>
-                Bonjour ! Je suis <strong>Ali Madani</strong>, passionné par le développement web depuis que j'ai découvert qu'on pouvait donner vie à des idées avec quelques lignes de code. 
+                Bonjour ! Je suis <strong>Ali Madani</strong>, passionné par le développement web depuis que j'ai découvert qu'on pouvait donner vie à des idées avec quelques lignes de code.
                 Ce blog est mon espace personnel pour partager mes découvertes, mes réussites, et surtout les leçons tirées de mes erreurs.
             </p>
 
@@ -67,9 +67,9 @@
                 <li><strong>Outils :</strong> Git, GitHub, VS Code</li>
             </ul>
 
-            <hr style="margin: 40px 0; border: none; border-top: 1px solid var(--couleur-bordure);">
-            
-            <p style="text-align: center; color: var(--couleur-secondaire); font-style: italic;">
+            <hr class="separateur-article">
+
+            <p class="note-contact">
                 N'hésitez pas à me contacter via mes réseaux sociaux ou à explorer les articles de ce blog !
             </p>
         </article>
@@ -102,5 +102,6 @@
         </div>
     </footer>
 
+    <script defer src="js/script.js"></script>
 </body>
 </html>

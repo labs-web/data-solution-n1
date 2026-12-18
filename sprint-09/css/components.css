@@ -94,6 +94,9 @@
 .etiquette-categorie.bleu { color: #1c5bba; }
 .etiquette-categorie.rose { color: #db2777; background: #fdf2f8; }
 .etiquette-categorie.vert { color: #059669; background: #ecfdf5; }
+.etiquette-categorie.emeraude { color: #047857; background: #d1fae5; }
+.etiquette-categorie.violet { color: #7c3aed; background: #f5f3ff; }
+.etiquette-categorie.orange { color: #d97706; background: #fffbeb; }
 
 /* Filtres de catégorie (Pilules) */
 .pilule-filtre {
@@ -102,6 +105,11 @@
     background: white;
     border: 1px solid var(--couleur-bordure);
     border-radius: 8px;
+}
+
+.pilule-grande {
+    font-size: 1.2rem;
+    padding: 15px 30px;
 }
 
 .pilule-filtre:hover {

@@ -1,5 +1,5 @@
 <?php
-// categorie-form.php : Ajouter ou modifier une catégorie
+// form.php : Ajouter ou modifier une catégorie
 // Pas d'authentification en S8
 require_once '../../db.php';
 

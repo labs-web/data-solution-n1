@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($article['titre']) ?> - Détail</title>
+    <title><?= htmlspecialchars($article['titre'], ENT_QUOTES, 'UTF-8') ?> - Détail</title>
     <!-- CSS Organisé pour N1 -->
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/layout.css">
@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
-    
+
     <!-- =====================================================
          MENU (EN-TÊTE)
     ====================================================== -->
@@ -36,35 +36,35 @@
     ====================================================== -->
     <article>
         <header class="entete-article-detail">
-            <span class="etiquette-categorie <?= htmlspecialchars($article['categorie_couleur']) ?>">
-                <?= htmlspecialchars($article['categorie_libelle']) ?>
+            <span class="etiquette-categorie <?= htmlspecialchars($article['categorie_couleur'], ENT_QUOTES, 'UTF-8') ?>">
+                <?= htmlspecialchars($article['categorie_libelle'], ENT_QUOTES, 'UTF-8') ?>
             </span>
-            <h1><?= htmlspecialchars($article['titre']) ?></h1>
-            
+            <h1><?= htmlspecialchars($article['titre'], ENT_QUOTES, 'UTF-8') ?></h1>
+
             <div class="auteur-article">
-                <img src="images/<?= htmlspecialchars($article['auteur_image'] ?: 'author.jpg') ?>" alt="Portrait de l'auteur">
+                <img src="images/<?= htmlspecialchars($article['auteur_image'] ?: 'author.jpg', ENT_QUOTES, 'UTF-8') ?>" alt="Portrait de l'auteur">
                 <div>
-                    <strong><?= htmlspecialchars($article['auteur_prenom'] . ' ' . $article['auteur_nom']) ?></strong>
+                    <strong><?= htmlspecialchars($article['auteur_prenom'] . ' ' . $article['auteur_nom'], ENT_QUOTES, 'UTF-8') ?></strong>
                     <span>Auteur du blog</span>
                 </div>
             </div>
-            
-            <div style="margin-top:20px; color:#6b7280; font-size:14px;">
-                <time datetime="<?= htmlspecialchars($article['date_creation']) ?>">
-                    <?= date('d M Y', strtotime($article['date_creation'])) ?>
-                </time> 
+
+            <div class="meta-article-detail">
+                <time datetime="<?= htmlspecialchars($article['date_creation'], ENT_QUOTES, 'UTF-8') ?>">
+                    <?= htmlspecialchars(date('d M Y', strtotime($article['date_creation'])), ENT_QUOTES, 'UTF-8') ?>
+                </time>
                 • <span>Lecture estimée : 5 min</span>
             </div>
         </header>
 
         <figure class="couverture-article">
-            <img src="images/<?= htmlspecialchars($article['image'] ?: 'article-cover.png') ?>" alt="Illustration principale de l'article">
+            <img src="images/<?= htmlspecialchars($article['image'] ?: 'article-cover.png', ENT_QUOTES, 'UTF-8') ?>" alt="Illustration principale de l'article">
         </figure>
 
         <main class="conteneur-principal-article">
             <section class="corps-article">
                 <!-- On utilise nl2br pour afficher les retours à la ligne du texte de la base de données -->
-                <?= nl2br(htmlspecialchars($article['contenu'])) ?>
+                <?= nl2br(htmlspecialchars($article['contenu'], ENT_QUOTES, 'UTF-8')) ?>
             </section>
         </main>
     </article>
@@ -96,5 +96,6 @@
         </div>
     </footer>
 
+    <script defer src="js/script.js"></script>
 </body>
 </html>

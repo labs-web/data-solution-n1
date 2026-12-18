@@ -86,6 +86,12 @@ body {
     padding: 0 30px;
 }
 
+.barre-recherche {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
 .barre-recherche input {
     padding: 10px 15px;
     border: 1px solid var(--couleur-bordure);
@@ -229,6 +235,9 @@ body {
     color: var(--couleur-texte-sombre);
     cursor: pointer;
     font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
 }
 
 .bouton-enregistrer {
@@ -239,6 +248,9 @@ body {
     color: var(--couleur-texte-clair);
     font-weight: bold;
     cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
 }
 
 .bouton-enregistrer:hover {
@@ -391,4 +403,128 @@ body {
 
 .bouton-login:hover {
     background-color: var(--couleur-primaire);
+}
+
+/* 7. Classes utilitaires & barre de filtres S11 */
+.titre-admin-logo {
+    margin: 0;
+    font-size: 16px;
+}
+
+.sous-titre-admin-logo {
+    font-size: 12px;
+    color: var(--couleur-texte-gris);
+}
+
+.pied-barre-laterale {
+    margin-top: auto;
+    padding: 20px;
+    border-top: 1px solid #374151;
+}
+
+.lien-deconnexion {
+    color: #f87171;
+}
+
+.nom-admin {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.alerte-erreur {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.bouton-supprimer {
+    color: #dc2626;
+    text-decoration: none;
+}
+
+.bouton-supprimer:hover {
+    background-color: #dc2626;
+    border-color: #dc2626;
+    color: var(--couleur-texte-clair);
+}
+
+.cellule-vide {
+    text-align: center;
+    color: var(--couleur-texte-gris);
+}
+
+.sous-titre-article {
+    font-size: 12px;
+    color: var(--couleur-texte-gris);
+}
+
+.info-image-actuelle {
+    font-size: 12px;
+    margin: 0 0 5px;
+    color: var(--couleur-texte-gris);
+}
+
+.logo-login {
+    margin: 0 auto 20px;
+    color: var(--couleur-texte-clair);
+}
+
+.formulaire-login {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.entete-mot-de-passe {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lien-oublie {
+    font-size: 12px;
+    color: var(--couleur-primaire);
+    text-decoration: none;
+}
+
+.pied-login {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.lien-retour-public {
+    color: var(--couleur-texte-gris);
+    text-decoration: none;
+}
+
+.barre-filtres {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--couleur-texte-clair);
+    border: 1px solid var(--couleur-bordure);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+}
+
+.champ-filtre-recherche {
+    flex: 1 1 240px;
+}
+
+.champ-filtre-select {
+    flex: 0 1 220px;
+}
+
+.actions-filtres {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }

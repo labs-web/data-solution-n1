@@ -1,5 +1,5 @@
 <?php
-// categorie-form.php : Ajouter ou modifier une catégorie
+// form.php : Ajouter ou modifier une catégorie
 require_once '../auth/check.php';
 require_once '../../db.php';
 
@@ -15,7 +15,7 @@ if ($id && $_SERVER['REQUEST_METHOD'] === 'GET') {
     $stmt = $pdo->prepare("SELECT * FROM categories WHERE id = :id");
     $stmt->execute(['id' => $id]);
     $categorie = $stmt->fetch();
-    
+
     if ($categorie) {
         $libelle = $categorie['libelle'];
         $couleur = $categorie['couleur'];
@@ -28,7 +28,7 @@ if ($id && $_SERVER['REQUEST_METHOD'] === 'GET') {
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $libelle = trim($_POST['nom_categorie'] ?? '');
     $couleur = trim($_POST['couleur_categorie'] ?? '');
-    
+
     if (empty($libelle) || empty($couleur)) {
         $erreur = "Veuillez remplir tous les champs obligatoires.";
     } else {
@@ -48,7 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 'couleur' => $couleur
             ]);
         }
-        
+
         // Redirection vers la liste
         header("Location: liste.php");
         exit();

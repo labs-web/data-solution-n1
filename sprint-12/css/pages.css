@@ -94,7 +94,8 @@
 }
 
 .grille-articles {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 24px;
 }
 
@@ -261,4 +262,124 @@
     border: 4px solid white;
     border-radius: 50%;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* UTILITAIRES DE PAGES PUBLIQUES */
+.meta-article-detail {
+    margin-top: 20px;
+    color: var(--couleur-secondaire);
+    font-size: 14px;
+}
+
+.message-vide {
+    text-align: center;
+    padding: 40px 16px;
+    color: var(--couleur-secondaire);
+}
+
+.section-categories-liste {
+    text-align: center;
+    padding: 40px 24px;
+}
+
+.liste-filtres-centres {
+    justify-content: center;
+}
+
+.titre-centre {
+    text-align: center;
+}
+
+.separateur-article {
+    margin: 40px 0;
+    border: none;
+    border-top: 1px solid var(--couleur-bordure);
+}
+
+.note-contact {
+    text-align: center;
+    color: var(--couleur-secondaire);
+    font-style: italic;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .banniere-accueil {
+        padding: 64px 24px;
+    }
+
+    .banniere-accueil h1 {
+        font-size: 40px;
+    }
+
+    .grille-articles {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .entete-article-detail {
+        padding: 64px 24px 48px;
+    }
+
+    .entete-article-detail h1 {
+        font-size: 36px;
+    }
+
+    .corps-article {
+        padding: 56px 36px;
+    }
+}
+
+@media (max-width: 640px) {
+    .banniere-accueil {
+        padding: 48px 16px;
+    }
+
+    .banniere-accueil h1 {
+        font-size: 30px;
+    }
+
+    .actions-banniere {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .section-articles {
+        padding: 48px 16px;
+    }
+
+    .entete-liste-articles {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .grille-articles {
+        grid-template-columns: 1fr;
+    }
+
+    .entete-article-detail {
+        padding: 48px 16px 36px;
+    }
+
+    .entete-article-detail h1 {
+        font-size: 28px;
+    }
+
+    .conteneur-principal-article {
+        margin-top: -40px;
+        margin-bottom: 48px;
+        padding: 0 16px;
+    }
+
+    .corps-article {
+        padding: 32px 20px;
+        border-radius: 20px;
+    }
+
+    .entete-page-simple {
+        padding: 56px 16px;
+    }
+
+    .entete-page-simple h1 {
+        font-size: 32px;
+    }
 }

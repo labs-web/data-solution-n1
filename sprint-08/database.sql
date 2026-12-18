@@ -42,7 +42,7 @@ CREATE TABLE IF NOT EXISTS `articles` (
 
 -- Insertion de données de test
 INSERT INTO `utilisateurs` (`nom`, `prenom`, `email`, `mot_de_passe`) VALUES
-('Admin', 'Super', 'admin@blog.local', '$2y$10$e3MG7k/3i2t6YK2qj0Q4rOQcwwcBQVzOkWnE9CA/4O..p4P8656/W');
+('Admin', 'Super', 'admin@blog.local', '$2y$10$QexMIkgYgiYEn/s4E2S78eG5.BJzu/JUni4Q2KaDVKtjweqSSGT6q');
 
 INSERT INTO `categories` (`libelle`, `couleur`) VALUES
 ('Développement', 'bleu'),

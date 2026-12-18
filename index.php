@@ -1,0 +1,326 @@
+<?php
+// index.php : Portail d'accès aux 12 snapshots de sprints (data-solution-n1)
+$sprints = [
+    [
+        'code' => 'Sprint 01',
+        'titre' => 'Premiers pas dans le Web',
+        'dossier' => 'sprint-01',
+        'entree' => 'sprint-01/public-index.html',
+        'entree_label' => 'Ouvrir l\'accueil HTML',
+        'liens_secondaires' => [],
+        'stack' => 'HTML5 / CSS3',
+        'resume' => 'Maquette statique de la page d\'accueil (public-index.html) et feuilles CSS3 modulaires (global.css, layout.css, components.css, pages.css).'
+    ],
+    [
+        'code' => 'Sprint 02',
+        'titre' => 'Page Article HTML/CSS',
+        'dossier' => 'sprint-02',
+        'entree' => 'sprint-02/public-index.html',
+        'entree_label' => 'Ouvrir l\'accueil HTML',
+        'liens_secondaires' => [
+            ['url' => 'sprint-02/public-article.html', 'label' => 'Page article HTML']
+        ],
+        'stack' => 'HTML5 / CSS3',
+        'resume' => 'Ajout de la maquette de détail d\'article (public-article.html) et des premiers styles complémentaires (css/style.css).'
+    ],
+    [
+        'code' => 'Sprint 03',
+        'titre' => 'Page d\'Accueil Statique',
+        'dossier' => 'sprint-03',
+        'entree' => 'sprint-03/public-index.html',
+        'entree_label' => 'Ouvrir l\'accueil HTML',
+        'liens_secondaires' => [
+            ['url' => 'sprint-03/public-article.html', 'label' => 'Page article HTML']
+        ],
+        'stack' => 'HTML5 / CSS3',
+        'resume' => 'Consolidation des styles CSS3 de la page d\'accueil et de la page article (css/style.css).'
+    ],
+    [
+        'code' => 'Sprint 04',
+        'titre' => 'Page d\'Accueil Dynamique PHP',
+        'dossier' => 'sprint-04',
+        'entree' => 'sprint-04/index.php',
+        'entree_label' => 'Ouvrir le site PHP',
+        'liens_secondaires' => [],
+        'stack' => 'PHP Procédural',
+        'resume' => 'Passage au PHP procédural : séparation traitement/affichage (index.php + index-template.php) avec tableaux en mémoire et serve.ps1.'
+    ],
+    [
+        'code' => 'Sprint 05',
+        'titre' => 'Données Fichiers & Fonctions',
+        'dossier' => 'sprint-05',
+        'entree' => 'sprint-05/index.php',
+        'entree_label' => 'Ouvrir le site PHP',
+        'liens_secondaires' => [],
+        'stack' => 'PHP / JSON',
+        'resume' => 'Extraction des fonctions modulaires dans fonctions.php et chargement des articles et catégories depuis des fichiers JSON.'
+    ],
+    [
+        'code' => 'Sprint 06',
+        'titre' => 'Connexion BDD MySQL',
+        'dossier' => 'sprint-06',
+        'entree' => 'sprint-06/index.php',
+        'entree_label' => 'Ouvrir le site PHP',
+        'liens_secondaires' => [
+            ['url' => 'sprint-06/install.php', 'label' => 'Installer la BDD']
+        ],
+        'stack' => 'MySQL / PDO',
+        'resume' => 'Schéma MySQL blog_n1 (database.sql, install.php), connexion PDO centralisée (db.php) et requêtes SELECT avec JOIN sur l\'accueil.'
+    ],
+    [
+        'code' => 'Sprint 07',
+        'titre' => 'Filtres & Espace Public',
+        'dossier' => 'sprint-07',
+        'entree' => 'sprint-07/index.php',
+        'entree_label' => 'Ouvrir le site public',
+        'liens_secondaires' => [
+            ['url' => 'sprint-07/categories.php', 'label' => 'Catégories'],
+            ['url' => 'sprint-07/apropos.php', 'label' => 'À propos'],
+            ['url' => 'sprint-07/install.php', 'label' => 'Installer la BDD']
+        ],
+        'stack' => 'PDO / JS Vanilla',
+        'resume' => 'Espace public complet : détail d\'article (article.php), filtrage par catégorie (categories.php), page À propos (apropos.php) et js/script.js.'
+    ],
+    [
+        'code' => 'Sprint 08',
+        'titre' => 'CRUD Catégories Admin',
+        'dossier' => 'sprint-08',
+        'entree' => 'sprint-08/index.php',
+        'entree_label' => 'Site public',
+        'liens_secondaires' => [
+            ['url' => 'sprint-08/admin/index.php', 'label' => 'Espace Admin'],
+            ['url' => 'sprint-08/install.php', 'label' => 'Installer la BDD']
+        ],
+        'stack' => 'PHP Admin / JS',
+        'resume' => 'Interface d\'administration (admin/css/admin-style.css), CRUD complet des catégories (liste.php, form.php, pattern PRG) et confirmation JS dans js/admin.js.'
+    ],
+    [
+        'code' => 'Sprint 09',
+        'titre' => 'CRUD Articles Admin',
+        'dossier' => 'sprint-09',
+        'entree' => 'sprint-09/index.php',
+        'entree_label' => 'Site public',
+        'liens_secondaires' => [
+            ['url' => 'sprint-09/admin/index.php', 'label' => 'Espace Admin'],
+            ['url' => 'sprint-09/install.php', 'label' => 'Installer la BDD']
+        ],
+        'stack' => 'PHP / Upload Sécurisé',
+        'resume' => 'CRUD complet des articles (admin/articles/liste.php, form.php) avec jointures catégories/auteurs et upload d\'image sécurisé (2 Mo, MIME, extension).'
+    ],
+    [
+        'code' => 'Sprint 10',
+        'titre' => 'Authentification Admin',
+        'dossier' => 'sprint-10',
+        'entree' => 'sprint-10/index.php',
+        'entree_label' => 'Site public',
+        'liens_secondaires' => [
+            ['url' => 'sprint-10/admin/index.php', 'label' => 'Connexion Admin'],
+            ['url' => 'sprint-10/install.php', 'label' => 'Installer la BDD']
+        ],
+        'stack' => 'Sessions / Bcrypt / JS',
+        'resume' => 'Authentification complète (login.php, logout.php, check.php), sessions $_SESSION, password_verify() et validation client JS du login.'
+    ],
+    [
+        'code' => 'Sprint 11',
+        'titre' => 'Recherche & Filtres Admin',
+        'dossier' => 'sprint-11',
+        'entree' => 'sprint-11/index.php',
+        'entree_label' => 'Site public',
+        'liens_secondaires' => [
+            ['url' => 'sprint-11/admin/index.php', 'label' => 'Espace Admin'],
+            ['url' => 'sprint-11/install.php', 'label' => 'Installer la BDD']
+        ],
+        'stack' => 'PDO LIKE / Filtres GET',
+        'resume' => 'Recherche par mot-clé (GET q) sur articles et catégories, filtrage par catégorie (GET categorie_id) en PDO préparé et interactions DOM dans js/admin.js.'
+    ],
+    [
+        'code' => 'Sprint 12',
+        'titre' => 'Finalisation & Soutenance',
+        'dossier' => 'sprint-12',
+        'entree' => 'sprint-12/index.php',
+        'entree_label' => 'Site public',
+        'liens_secondaires' => [
+            ['url' => 'sprint-12/admin/index.php', 'label' => 'Espace Admin'],
+            ['url' => 'sprint-12/install.php', 'label' => 'Installer la BDD']
+        ],
+        'stack' => 'CSS3 Responsive / Final',
+        'resume' => 'Design responsive CSS3 pur (@media max-width 900px / 640px) pour Public et Admin, parité complète avec l\'application de référence et README.md.'
+    ],
+];
+?>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portail des Sprints — Blog Personnel (Palier N1)</title>
+    <style>
+        :root {
+            --fond: #f8fafc;
+            --carte: #ffffff;
+            --texte: #1e293b;
+            --secondaire: #64748b;
+            --primaire: #2673e8;
+            --primaire-hover: #1c5bba;
+            --bordure: #e2e8f0;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--fond);
+            color: var(--texte);
+            line-height: 1.5;
+        }
+        .conteneur {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 32px 20px 64px;
+        }
+        .entete {
+            background: var(--carte);
+            border: 1px solid var(--bordure);
+            border-radius: 14px;
+            padding: 28px;
+            margin-bottom: 28px;
+        }
+        .entete h1 {
+            margin: 0 0 8px;
+            font-size: 28px;
+            color: #0f172a;
+        }
+        .entete p {
+            margin: 0;
+            color: var(--secondaire);
+        }
+        .info-admin {
+            margin-top: 14px;
+            padding: 12px 16px;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #1e40af;
+        }
+        .grille {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 20px;
+        }
+        .carte {
+            background: var(--carte);
+            border: 1px solid var(--bordure);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .carte-haut {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+        }
+        .badge-sprint {
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 99px;
+            background: #eff6ff;
+            color: var(--primaire);
+        }
+        .badge-stack {
+            font-size: 12px;
+            color: var(--secondaire);
+            background: #f1f5f9;
+            padding: 4px 10px;
+            border-radius: 99px;
+        }
+        .carte h2 {
+            margin: 0;
+            font-size: 18px;
+            color: #0f172a;
+        }
+        .carte p {
+            margin: 0;
+            font-size: 14px;
+            color: var(--secondaire);
+            flex: 1;
+        }
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding-top: 8px;
+            border-top: 1px solid #f1f5f9;
+        }
+        .btn-primaire {
+            display: inline-block;
+            padding: 8px 14px;
+            background: var(--primaire);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        .btn-primaire:hover {
+            background: var(--primaire-hover);
+        }
+        .btn-secondaire {
+            display: inline-block;
+            padding: 8px 12px;
+            background: #ffffff;
+            color: var(--texte);
+            border: 1px solid var(--bordure);
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 13px;
+        }
+        .btn-secondaire:hover {
+            border-color: var(--primaire);
+            color: var(--primaire);
+        }
+    </style>
+</head>
+<body>
+    <div class="conteneur">
+        <header class="entete">
+            <h1>Portail des Sprints — Blog Personnel (Palier N1)</h1>
+            <p>Accédez directement à chacun des 12 snapshots depuis un seul serveur local PHP, avec le rappel des fonctionnalités ajoutées à chaque étape.</p>
+            <div class="info-admin">
+                <strong>Sprints S06–S12 (MySQL / Admin) :</strong> exécutez <code>install.php</code> une première fois pour créer la base <code>blog_n1</code>. Identifiants admin (S10–S12) : <code>admin@blog.local</code> / <code>admin</code>.
+            </div>
+        </header>
+
+        <main class="grille">
+            <?php foreach ($sprints as $sprint): ?>
+                <?php $existe = is_dir(__DIR__ . '/' . $sprint['dossier']); ?>
+                <article class="carte">
+                    <div class="carte-haut">
+                        <span class="badge-sprint"><?= htmlspecialchars($sprint['code'], ENT_QUOTES, 'UTF-8') ?></span>
+                        <span class="badge-stack"><?= htmlspecialchars($sprint['stack'], ENT_QUOTES, 'UTF-8') ?></span>
+                    </div>
+                    <h2><?= htmlspecialchars($sprint['titre'], ENT_QUOTES, 'UTF-8') ?></h2>
+                    <p><?= htmlspecialchars($sprint['resume'], ENT_QUOTES, 'UTF-8') ?></p>
+                    <div class="actions">
+                        <?php if ($existe): ?>
+                            <a href="<?= htmlspecialchars($sprint['entree'], ENT_QUOTES, 'UTF-8') ?>" class="btn-primaire">
+                                <?= htmlspecialchars($sprint['entree_label'], ENT_QUOTES, 'UTF-8') ?>
+                            </a>
+                            <?php foreach ($sprint['liens_secondaires'] as $lien): ?>
+                                <a href="<?= htmlspecialchars($lien['url'], ENT_QUOTES, 'UTF-8') ?>" class="btn-secondaire">
+                                    <?= htmlspecialchars($lien['label'], ENT_QUOTES, 'UTF-8') ?>
+                                </a>
+                            <?php endforeach; ?>
+                        <?php else: ?>
+                            <span class="badge-stack">Dossier absent</span>
+                        <?php endif; ?>
+                    </div>
+                </article>
+            <?php endforeach; ?>
+        </main>
+    </div>
+</body>
+</html>

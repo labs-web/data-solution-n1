@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= $id ? 'Modifier' : 'Ajouter' ?> une Catégorie - Admin Mon Blog</title>
     <!-- Lien vers notre fichier CSS natif -->
     <link rel="stylesheet" href="../css/admin-style.css">
@@ -13,8 +14,8 @@
         <div class="en-tete-logo">
             <div class="logo-icone">B.</div>
             <div>
-                <h2 style="margin: 0; font-size: 16px;">Admin</h2>
-                <span style="font-size: 12px; color: var(--couleur-texte-gris);">Mon Blog</span>
+                <h2 class="titre-admin-logo">Admin</h2>
+                <span class="sous-titre-admin-logo">Mon Blog</span>
             </div>
         </div>
 
@@ -23,14 +24,14 @@
             <a href="../articles/liste.php" class="lien-menu">Articles</a>
         </nav>
 
-        <div style="margin-top: auto; padding: 20px; border-top: 1px solid #374151;">
-            <a href="../auth/logout.php" class="lien-menu" style="color: #f87171;">Déconnexion</a>
+        <div class="pied-barre-laterale">
+            <a href="../auth/logout.php" class="lien-menu lien-deconnexion">Déconnexion</a>
         </div>
     </aside>
 
     <!-- 2. Zone principale (Droite) -->
     <div class="zone-principale">
-        
+
         <!-- En-tête haut de la page -->
         <header class="en-tete-haut">
             <div class="barre-recherche">
@@ -38,15 +39,15 @@
             </div>
             <div class="profil-admin">
                 <a href="../../index.php" class="bouton-retour">Voir le site</a>
-                <span style="font-weight: bold; font-size: 14px;">
-                    Bonjour, <?= htmlspecialchars($_SESSION['utilisateur_prenom'] ?? 'Admin') ?>
+                <span class="nom-admin">
+                    Bonjour, <?= htmlspecialchars($_SESSION['utilisateur_prenom'] ?? 'Admin', ENT_QUOTES, 'UTF-8') ?>
                 </span>
             </div>
         </header>
 
         <!-- Contenu principal -->
         <main class="contenu-page">
-            
+
             <div class="entete-formulaire">
                 <h1 class="titre-page"><?= $id ? 'Modifier la catégorie' : 'Ajouter une Catégorie' ?></h1>
                 <a href="liste.php" class="bouton-retour">Retour à la liste</a>
@@ -54,21 +55,21 @@
 
             <!-- Affichage des erreurs éventuelles -->
             <?php if (!empty($erreur)): ?>
-                <div style="background-color: #fee2e2; color: #b91c1c; padding: 10px; border-radius: 5px; margin-bottom: 20px; font-size: 14px;">
-                    <?= htmlspecialchars($erreur) ?>
+                <div class="alerte-erreur">
+                    <?= htmlspecialchars($erreur, ENT_QUOTES, 'UTF-8') ?>
                 </div>
             <?php endif; ?>
 
             <!-- Formulaire d'ajout/modification de catégorie -->
-            <form action="form.php<?= $id ? '?id=' . $id : '' ?>" method="POST" class="carte-formulaire">
-                
+            <form action="form.php<?= $id ? '?id=' . (int)$id : '' ?>" method="POST" class="carte-formulaire">
+
                 <div class="corps-formulaire">
                     <!-- Champ Nom -->
                     <div class="groupe-champ">
                         <label for="nom_categorie">Nom de la catégorie <span class="etoile-obligatoire">*</span></label>
-                        <input type="text" id="nom_categorie" name="nom_categorie" class="champ-texte" 
-                               placeholder="Ex: Développement Web" 
-                               value="<?= htmlspecialchars($libelle) ?>" required>
+                        <input type="text" id="nom_categorie" name="nom_categorie" class="champ-texte"
+                               placeholder="Ex: Développement Web"
+                               value="<?= htmlspecialchars($libelle, ENT_QUOTES, 'UTF-8') ?>" required>
                         <p class="texte-aide">Ce nom sera affiché publiquement sur le blog.</p>
                     </div>
 
@@ -89,7 +90,7 @@
 
                 <!-- Boutons d'action -->
                 <div class="pied-formulaire">
-                    <a href="liste.php" class="bouton-annuler" style="text-decoration:none;">Annuler</a>
+                    <a href="liste.php" class="bouton-annuler">Annuler</a>
                     <button type="submit" class="bouton-enregistrer">
                         <?= $id ? 'Mettre à jour' : 'Enregistrer' ?>
                     </button>
@@ -99,5 +100,6 @@
         </main>
     </div>
 
+    <script defer src="../../js/admin.js"></script>
 </body>
 </html>

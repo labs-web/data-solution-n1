@@ -104,6 +104,11 @@
     border-radius: 8px;
 }
 
+.pilule-grande {
+    font-size: 1.2rem;
+    padding: 15px 30px;
+}
+
 .pilule-filtre:hover {
     color: var(--couleur-primaire);
     border-color: var(--couleur-primaire);

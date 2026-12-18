@@ -9,14 +9,15 @@ Ce dépôt héberge les `12` snapshots progressifs (`sprint-01/` à `sprint-12/`
 - `sprint-03/` — **Page d'Accueil Statique :** consolidation de `css/style.css` (`10` fichiers).
 - `sprint-04/` — **Page d'Accueil Dynamique PHP :** passage en PHP procédural (`index.php`, `index-template.php`, tableau en mémoire), ajout de `serve.ps1` et archivage dans `maquette/` (`18` fichiers).
 - `sprint-05/` — **Données Fichiers & Fonctions :** extraction de `fonctions.php` et lecture JSON dans `data/articles.json` et `data/categories.json` (`21` fichiers).
-- `sprint-06/` — **Connexion BDD MySQL :** création de `database.sql` et `db.php` (PDO) en remplacement des fichiers JSON et de `fonctions.php` (`20` fichiers).
-- `sprint-07/` — **Filtres & Espace Public :** ajout de `article.php`, `categories.php`, `apropos.php`, leurs templates, `js/script.js` et les pages `.html` publiques (`24` fichiers).
-- `sprint-08/` — **CRUD Catégories Admin :** création de `admin/index.php`, `admin/categories/` (`liste.php`, `form.php` et templates), `admin/css/admin-style.css` et `js/admin.js` (`34` fichiers).
-- `sprint-09/` — **CRUD Articles Admin :** création de `admin/articles/` (`liste.php`, `form.php` et templates) avec jointures SQL (`39` fichiers).
-- `sprint-10/` — **Authentification Admin :** ajout de `admin/auth/` (`check.php`, `login.php`, `login-template.php`, `logout.php`) et protection des contrôleurs admin (`45` fichiers).
-- `sprint-11/` — **Recherche & Filtres Admin :** snapshot migré en l'état, identique à `sprint-10/` (barre de recherche statique non encore implémentée) (`45` fichiers).
-- `sprint-12/` — **Finalisation & Soutenance :** ajout de `install.php` et `README.md`, suppression de `js/script.js`, `js/admin.js` et `maquette/public-index.html` (`44` fichiers).
+- `sprint-06/` — **Connexion BDD MySQL :** création de `database.sql` (avec hash bcrypt valide pour `admin@blog.local` / `admin`), `db.php` (PDO) et `install.php` en remplacement des fichiers JSON et de `fonctions.php` (`21` fichiers).
+- `sprint-07/` — **Filtres & Espace Public :** ajout de `article.php`, `categories.php`, `apropos.php`, leurs templates et `js/script.js` (`<script defer>`) (`20` fichiers).
+- `sprint-08/` — **CRUD Catégories Admin :** création de `admin/index.php`, `admin/categories/` (`liste.php`, `form.php` et templates), `admin/css/admin-style.css` et `js/admin.js` (`27` fichiers).
+- `sprint-09/` — **CRUD Articles Admin :** création de `admin/articles/` (`liste.php`, `form.php` avec upload image sécurisé, et templates) avec jointures SQL (`31` fichiers).
+- `sprint-10/` — **Authentification Admin :** ajout de `admin/auth/` (`check.php`, `login.php`, `login-template.php`, `logout.php`), protection des contrôleurs admin et validation JS côté client (`35` fichiers).
+- `sprint-11/` — **Recherche & Filtres Admin :** recherche par mot-clé (`GET` `q`) et filtrage par catégorie (`GET` `categorie_id`) en PDO préparé dans `admin/articles/liste.php` et `admin/categories/liste.php`, plus interactions DOM dans `js/admin.js` (`35` fichiers).
+- `sprint-12/` — **Finalisation & Soutenance :** ajout de `README.md` et finalisation CSS3 responsive (`@media` queries Public et Admin) alignée sur `realisation-globale/app/` (`36` fichiers).
 
 ## Dépôt associé
 
+- Lancer tous les snapshots depuis un seul serveur local : exécuter `./serve.ps1` à la racine de `data-solution-n1/` et ouvrir `http://localhost:8000` (`index.php`).
 - Réalisation globale et fiches d'incréments : [data-realisation-n1](../data-realisation-n1/README.md).
