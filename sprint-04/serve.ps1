@@ -13,3 +13,6 @@ Write-Host ""
 
 # Lancement du serveur PHP avec l'affichage des erreurs activé
 php -d display_errors=1 -d error_reporting=E_ALL -S localhost:8000
+
+
+
