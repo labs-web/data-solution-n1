@@ -306,11 +306,11 @@ $sprints = [
                     <p><?= htmlspecialchars($sprint['resume'], ENT_QUOTES, 'UTF-8') ?></p>
                     <div class="actions">
                         <?php if ($existe): ?>
-                            <a href="<?= htmlspecialchars($sprint['entree'], ENT_QUOTES, 'UTF-8') ?>" class="btn-primaire">
+                            <a href="<?= htmlspecialchars($sprint['entree'], ENT_QUOTES, 'UTF-8') ?>" class="btn-primaire" target="_blank" rel="noopener noreferrer">
                                 <?= htmlspecialchars($sprint['entree_label'], ENT_QUOTES, 'UTF-8') ?>
                             </a>
                             <?php foreach ($sprint['liens_secondaires'] as $lien): ?>
-                                <a href="<?= htmlspecialchars($lien['url'], ENT_QUOTES, 'UTF-8') ?>" class="btn-secondaire">
+                                <a href="<?= htmlspecialchars($lien['url'], ENT_QUOTES, 'UTF-8') ?>" class="btn-secondaire" target="_blank" rel="noopener noreferrer">
                                     <?= htmlspecialchars($lien['label'], ENT_QUOTES, 'UTF-8') ?>
                                 </a>
                             <?php endforeach; ?>
