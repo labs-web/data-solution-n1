@@ -1,0 +1,9 @@
+{
+  "name": "blog-n1-sandbox-s1",
+  "version": "1.0.0",
+  "description": "Exercices JavaScript Node.js de la Session S1 (UA.121.11)",
+  "private": true,
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}

@@ -5,23 +5,26 @@ $sprints = [
         'code' => 'Sprint 01',
         'titre' => 'Premiers pas dans le Web',
         'dossier' => 'sprint-01',
-        'entree' => 'sprint-01/public-index.html',
-        'entree_label' => 'Ouvrir l\'accueil HTML',
-        'liens_secondaires' => [],
-        'stack' => 'HTML5 / CSS3',
-        'resume' => 'Maquette statique de la page d\'accueil (public-index.html) et feuilles CSS3 modulaires (global.css, layout.css, components.css, pages.css).'
+        'entree' => 'sprint-01/README.md',
+        'entree_label' => 'Voir les livrables S1',
+        'liens_secondaires' => [
+            ['url' => 'sprint-01/docs/analyse/contexte-et-acteurs.md', 'label' => 'Analyse du Blog'],
+            ['url' => 'sprint-01/sandbox-js/presentation.js', 'label' => 'Sandbox JS']
+        ],
+        'stack' => 'Node.js / Sandbox JS',
+        'resume' => 'Découverte du Web, analyse et conception initiale dans docs/, et premiers scripts JavaScript Node.js dans sandbox-js/ (0 HTML/CSS).'
     ],
     [
         'code' => 'Sprint 02',
         'titre' => 'Page Article HTML/CSS',
         'dossier' => 'sprint-02',
-        'entree' => 'sprint-02/public-index.html',
-        'entree_label' => 'Ouvrir l\'accueil HTML',
+        'entree' => 'sprint-02/src/public-article.html',
+        'entree_label' => 'Ouvrir la page article',
         'liens_secondaires' => [
-            ['url' => 'sprint-02/public-article.html', 'label' => 'Page article HTML']
+            ['url' => 'sprint-02/README.md', 'label' => 'Livrables S2']
         ],
-        'stack' => 'HTML5 / CSS3',
-        'resume' => 'Ajout de la maquette de détail d\'article (public-article.html) et des premiers styles complémentaires (css/style.css).'
+        'stack' => 'HTML5 / CSS3 / Sandbox JS',
+        'resume' => 'Première page statique de détail d\'article dans src/ (public-article.html + css/style.css), exercices conditions/boucles dans sandbox-js/ et documentation dans docs/.'
     ],
     [
         'code' => 'Sprint 03',
