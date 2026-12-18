@@ -21,10 +21,11 @@ $sprints = [
         'entree' => 'sprint-02/src/public-article.html',
         'entree_label' => 'Ouvrir la page article',
         'liens_secondaires' => [
-            ['url' => 'sprint-02/README.md', 'label' => 'Livrables S2']
+            ['url' => 'sprint-02/README.md', 'label' => 'Livrables S2'],
+            ['url' => 'sprint-02/sandbox-js/conditions.js', 'label' => 'Sandbox JS']
         ],
         'stack' => 'HTML5 / CSS3 / Sandbox JS',
-        'resume' => 'Première page statique de détail d\'article dans src/ (public-article.html + css/style.css), exercices conditions/boucles dans sandbox-js/ et documentation dans docs/.'
+        'resume' => 'Page statique autonome de détail d\'article dans src/ (public-article.html + css/style.css), scripts conditions/boucles/pyramide dans sandbox-js/ et 6 livrables dans docs/.'
     ],
     [
         'code' => 'Sprint 03',

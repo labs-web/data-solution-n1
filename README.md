@@ -5,7 +5,7 @@ Ce dépôt héberge les `12` snapshots progressifs (`sprint-01/` à `sprint-12/`
 ## Progression par Session (`sprint-01` à `sprint-12`)
 
 - `sprint-01/` — **Premiers pas dans le Web :** livrables documentaires dans `docs/` (`methode/`, `analyse/`, `conception/`, `veille/`) et scripts JavaScript Node.js dans `sandbox-js/` (`package.json`, `presentation.js`, `article.js`, `echange.js`), sans code HTML/CSS (`9` fichiers ; ancien snapshot archivé dans `archives/sprint-01/`).
-- `sprint-02/` — **Page Article HTML/CSS :** code source du Blog isolé dans `src/` (`public-article.html`, `css/style.css`, `images/`), exercices `sandbox-js/conditions-boucles.js` et documents `docs/` (`11` fichiers ; ancien snapshot archivé dans `archives/sprint-02/`).
+- `sprint-02/` — **Page Article HTML/CSS :** code source autonome du Blog isolé dans `src/` (`public-article.html`, `css/style.css`, `images/`), exercices `sandbox-js/` (`conditions.js`, `boucles.js`, `pyramide.js`) et `6` documents `docs/` (`15` fichiers ; ancien snapshot archivé dans `archives/sprint-02/`).
 - `sprint-03/` — **Page d'Accueil Statique :** consolidation de `css/style.css` (`10` fichiers).
 - `sprint-04/` — **Page d'Accueil Dynamique PHP :** passage en PHP procédural (`index.php`, `index-template.php`, tableau en mémoire), ajout de `serve.ps1` et archivage dans `maquette/` (`18` fichiers).
 - `sprint-05/` — **Données Fichiers & Fonctions :** extraction de `fonctions.php` et lecture JSON dans `data/articles.json` et `data/categories.json` (`21` fichiers).
