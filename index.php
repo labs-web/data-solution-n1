@@ -71,27 +71,29 @@ $sprints = [
         'code' => 'Sprint 06',
         'titre' => 'Connexion BDD MySQL',
         'dossier' => 'sprint-06',
-        'entree' => 'sprint-06/index.php',
+        'entree' => 'sprint-06/src/index.php',
         'entree_label' => 'Ouvrir le site PHP',
         'liens_secondaires' => [
-            ['url' => 'sprint-06/install.php', 'label' => 'Installer la BDD']
+            ['url' => 'sprint-06/src/install.php', 'label' => 'Installer la BDD'],
+            ['url' => 'sprint-06/README.md', 'label' => 'Livrables S6']
         ],
         'stack' => 'MySQL / PDO',
-        'resume' => 'Schéma MySQL blog_n1 (database.sql, install.php), connexion PDO centralisée (db.php) et requêtes SELECT avec JOIN sur l\'accueil.'
+        'resume' => 'Schéma MySQL blog_n1 dans src/ (database.sql, install.php, db.php, index.php), exercices Xdebug dans exercices/ et SQL/Kanban/Veille dans docs/.'
     ],
     [
         'code' => 'Sprint 07',
         'titre' => 'Filtres & Espace Public',
         'dossier' => 'sprint-07',
-        'entree' => 'sprint-07/index.php',
+        'entree' => 'sprint-07/src/index.php',
         'entree_label' => 'Ouvrir le site public',
         'liens_secondaires' => [
-            ['url' => 'sprint-07/categories.php', 'label' => 'Catégories'],
-            ['url' => 'sprint-07/apropos.php', 'label' => 'À propos'],
-            ['url' => 'sprint-07/install.php', 'label' => 'Installer la BDD']
+            ['url' => 'sprint-07/src/categories.php', 'label' => 'Catégories'],
+            ['url' => 'sprint-07/src/apropos.php', 'label' => 'À propos'],
+            ['url' => 'sprint-07/sandbox-js/solution.js', 'label' => 'Sandbox JS'],
+            ['url' => 'sprint-07/README.md', 'label' => 'Livrables S7']
         ],
-        'stack' => 'PDO / JS Vanilla',
-        'resume' => 'Espace public complet : détail d\'article (article.php), filtrage par catégorie (categories.php), page À propos (apropos.php) et js/script.js.'
+        'stack' => 'PDO / JS Vanilla / CSS :root',
+        'resume' => 'Espace public complet dans src/ (article.php, categories.php, apropos.php, css :root, js/script.js), solution.js dans sandbox-js/, .gitignore et docs/.'
     ],
     [
         'code' => 'Sprint 08',

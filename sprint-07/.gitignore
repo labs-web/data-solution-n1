@@ -1,0 +1,4 @@
+# Exclusions locales du projet Blog Personnel N1 (T.151.151)
+vendor/
+.env
+*.log
