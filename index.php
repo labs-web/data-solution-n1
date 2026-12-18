@@ -45,11 +45,14 @@ $sprints = [
         'code' => 'Sprint 04',
         'titre' => 'Page d\'Accueil Dynamique PHP',
         'dossier' => 'sprint-04',
-        'entree' => 'sprint-04/index.php',
+        'entree' => 'sprint-04/src/index.php',
         'entree_label' => 'Ouvrir le site PHP',
-        'liens_secondaires' => [],
-        'stack' => 'PHP Procédural',
-        'resume' => 'Passage au PHP procédural : séparation traitement/affichage (index.php + index-template.php) avec tableaux en mémoire et serve.ps1.'
+        'liens_secondaires' => [
+            ['url' => 'sprint-04/exercices/test-serveur.php', 'label' => 'Exercices PHP'],
+            ['url' => 'sprint-04/README.md', 'label' => 'Livrables S4']
+        ],
+        'stack' => 'PHP Procédural / Conception MCD',
+        'resume' => 'Séparation traitement/affichage dans src/ (index.php + index-template.php), exercices initiaux dans exercices/ et livrables MCD/Veille dans docs/.'
     ],
     [
         'code' => 'Sprint 05',

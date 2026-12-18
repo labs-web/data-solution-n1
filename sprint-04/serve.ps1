@@ -11,8 +11,8 @@ Write-Host ""
 Write-Host "🛑 Pour arrêter le serveur, appuyez sur CTRL+C" -ForegroundColor Red
 Write-Host ""
 
-# Lancement du serveur PHP avec l'affichage des erreurs activé
-php -d display_errors=1 -d error_reporting=E_ALL -S localhost:8000
+# Lancement du serveur PHP avec l'affichage des erreurs activé sur src/
+php -d display_errors=1 -d error_reporting=E_ALL -S localhost:8000 -t src
 
 
 
