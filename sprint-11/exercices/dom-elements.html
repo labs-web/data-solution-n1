@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice DOM — Créer, insérer et supprimer des éléments (T.122.351)</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 16px; color: #1f2937; }
+        .badge-tag { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; margin: 4px; background: #e0ecff; color: #1c5bba; border-radius: 999px; }
+        .badge-tag.important { background: #fee2e2; color: #b91c1c; }
+    </style>
+</head>
+<body>
+    <h1>Manipulation de base du DOM (T.122.351)</h1>
+    <div>
+        <input type="text" id="champ-note" placeholder="Saisir un mot-clé...">
+        <button type="button" id="btn-ajouter">Ajouter</button>
+    </div>
+    <ul id="liste-tags"></ul>
+
+    <script>
+        const champ = document.getElementById('champ-note');
+        const bouton = document.getElementById('btn-ajouter');
+        const liste = document.getElementById('liste-tags');
+
+        bouton.addEventListener('click', function () {
+            const texte = champ.value.trim();
+            if (texte === '') return;
+
+            const li = document.createElement('li');
+            li.classList.add('badge-tag');
+            li.textContent = texte + ' ';
+
+            const btnSuppr = document.createElement('button');
+            btnSuppr.type = 'button';
+            btnSuppr.textContent = 'Supprimer';
+            btnSuppr.addEventListener('click', function () {
+                li.remove();
+            });
+
+            li.appendChild(btnSuppr);
+            liste.appendChild(li);
+            champ.value = '';
+        });
+    </script>
+</body>
+</html>
